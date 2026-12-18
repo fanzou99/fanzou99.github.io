@@ -33,13 +33,13 @@ I list my first- or corresponding-author articles below. They are grouped by pri
 <h4>&nbsp;&nbsp;&nbsp; Low-mass galaxies and (potentially) intermediate-mass black holes</h4>
 <ul>
   <li>A Rare Eddington-Limited, Heavily Obscured Low-Mass Active Galactic Nucleus Likely Triggered by a Galaxy Merger (<a href="https://scixplorer.org/abs/2026ApJ..1003..172W/abstract">Wang+26a</a>)</li>
-  <li>Pushing Variability Searches to Extreme Dwarf Galaxies with the Vera C. Rubin Observatory Data Preview 2 (<a href="https://ui.adsabs.harvard.edu/abs/2026arXiv261010755Z/abstract">Zou+26a</a>)</li>
+  <li>Pushing Variability Searches to Extreme Dwarf Galaxies with the Vera C. Rubin Observatory Data Preview 2 (<a href="https://ui.adsabs.harvard.edu/abs/2026arXiv261010755Z/abstract">Zou+26a</a>; under review)</li>
   <li>Central Massive Black Holes Are Not Ubiquitous in Local Low-Mass Galaxies (<a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...992..176Z/abstract">Zou+25b</a>)</li>
   <li>Identification and Characterization of a Large Sample of Distant Active Dwarf Galaxies in XMM-SERVS (<a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...950..136Z/abstract">Zou+23</a>)</li>
 </ul>
 <h4>&nbsp;&nbsp;&nbsp; Early universe</h4>
 <ul>
-  <li>DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas (<a href="https://ui.adsabs.harvard.edu/abs/2026arXiv261137914Z/abstract">Zou+26b</a>)</li>
+  <li>DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas (<a href="https://ui.adsabs.harvard.edu/abs/2026arXiv261137914Z/abstract">Zou+26b</a>; under review)</li>
   <li>Revisiting the Claim for a Direct-Collapse Black Hole in UHZ1 at z = 10.05 (<a href="https://scixplorer.org/abs/2026ApJ..1010..164Z/abstract">Zou+26c</a>)</li>
 </ul>
 
